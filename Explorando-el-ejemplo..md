@@ -1,3 +1,0 @@
-# Explorando el ejemplo.
-
-
