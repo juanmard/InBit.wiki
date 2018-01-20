@@ -2,7 +2,7 @@
 
 ## Conceptos básicos.
 
-Como introducción a las __tecnologías web para escritorio__ y su uso específico para programas que utilicen las posibilidades de las FPGA, se estudiará este sencillo ejemplo de [_Obijuan_]().
+Como introducción a las __tecnologías web para escritorio__ y su uso específico para programas que utilicen las posibilidades de las FPGA, se estudiará este sencillo ejemplo de [_Obijuan_](https://github.com/FPGAwars/InBit).
 
 Las **tecnologías web para escritorio** intentan aprovechar la potencialidad de todo el código escrito para aplicaciones web, es decir, código escrito (fundamentalmente mediante la terna HTML+CSS+JavaScript) y preparado para ser interpretado por un explorador web (el conocido como _"navegador de Internet"_).
 
