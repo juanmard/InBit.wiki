@@ -14,9 +14,9 @@ Este _Framework_ separará lo que se conoce como _Frontend_ (lo que se muestra a
 
 El _Frontend_ está por tanto más asociado al código en HTML+CSS y el _Backend_ está más asociado al código en _JavaScript_.
 
-Este ejemplo usa el _Framework de JavaScript_ libre conocido como [Electron](https://en.wikipedia.org/wiki/Electron_(software_framework). La elección de este _Framework_ para el ejemplo que se explora, según indica _Obijuan_, es por dos motivos: es _libre_ y lo utiliza el editor de texto [_Atom_](https://es.wikipedia.org/wiki/Atom_(editor_de_textos) en el desarrollo de su propio código.
+Este ejemplo usa el _Framework de JavaScript_ libre conocido como [Electron](https://en.wikipedia.org/wiki/Electron_(software_framework)). La elección de este _Framework_ para el ejemplo que se explora, según indica _Obijuan_, es por dos motivos: es _libre_ y lo utiliza el editor de texto [_Atom_](https://es.wikipedia.org/wiki/Atom_(editor_de_textos)) en el desarrollo de su propio código.
 
-Electron utiliza como _backend_ para interpretar el código _JavaScript_ el entorno de ejecución conocido como [**_Nodejs_**](https://es.wikipedia.org/wiki/Node.js) y como _frontend_ para interpretar HTML+CSS, [**_Chromium_**](https://es.wikipedia.org/wiki/Chromium_(navegador).
+Electron utiliza como _backend_ para interpretar el código _JavaScript_ el entorno de ejecución conocido como [**_Nodejs_**](https://es.wikipedia.org/wiki/Node.js) y como _frontend_ para interpretar HTML+CSS, [**_Chromium_**](https://es.wikipedia.org/wiki/Chromium_(navegador)).
 
 **_Electron_** es, en resumidas cuentas, un programa más en nuestro sistema operativo que, al ejecutarlo, toma una serie de ficheros escritos con el formato de una página web y los interpreta generando una aplicación en nuestro escritorio.
 
@@ -31,7 +31,7 @@ Así, una aplicación que utilice _Electron_ debe disponer de una estructura bá
 ### Entendiendo el binomio _Nodejs_+_npm_.
 Como se ha dicho, el _Framework de JavaScript_ **_Nodejs_** se encarga de ejecutar el código _JavaScript_ en el lado del servidor (_backend local_ en el caso de nuestro escritorio), pero le debemos proporcionar el código que debe ejecutar. Para no empezar de cero se suelen utilizar bibliotecas de código ya generado para la web,  para localizar este código y sus dependencias están los manejadores o gestores de paquetes.
 
-Eso es simplemte [_npm_](https://en.wikipedia.org/wiki/Npm_(software) un **gestor de paquetes** de _JavaScript_. El binomio tan íntimo que se establece entre ambos programas se debe a que es el gestor por defecto de _Nodejs_, pero existen otras alternativas a este gestor de paquetes de _JavaScript_. Entre estos programas alternativos están: ied, pnpm, npm_install, npmd, yarn...
+Eso es simplemte [_npm_](https://en.wikipedia.org/wiki/Npm_(software)) un **gestor de paquetes** de _JavaScript_. El binomio tan íntimo que se establece entre ambos programas se debe a que es el gestor por defecto de _Nodejs_, pero existen otras alternativas a este gestor de paquetes de _JavaScript_. Entre estos programas alternativos están: ied, pnpm, npm_install, npmd, yarn...
 
 Explorando las posibilidades del ejemplo más adelante probaremos otro de estos gestores, [**yarn**](https://yarnpkg.com/lang/en/) y veremos que es tan sencillo de utilizar como el gestor que viene por defecto con _Nodejs_.
 
@@ -52,23 +52,23 @@ clonar o descomprimir la copia descargada, aparecerá la siguiente estructura de
 ```
     InBit
     |-- circuits
-    |   `-- dtr-leds.ice (Fichero para programar la FPGA con 'icestudio'.)
+    |   `-- dtr-leds.ice              (Fichero para programar la FPGA con 'icestudio'.)
     |
     |-- wiki
     |   `-- v0.1
-    |       |-- dtr-leds-circuit.png    (Imágenes para la documentación.)
+    |       |-- dtr-leds-circuit.png  (Imágenes para la documentación.)
     |       `-- inbit-animation-01.gif
     |
-    |-- LICENSE    (Licencia y documentación del proyecto.)
+    |-- LICENSE                       (Licencia y documentación del proyecto.)
     |-- README.md
     |-- Readme.md
     |
-    |-- package.json  (Fichero con los metadatos.)
+    |-- package.json                  (Fichero con los metadatos.)
     |
-    |-- main.js       (Ficheros de código de la aplicación.)
+    |-- main.js                       (Ficheros de código de la aplicación.)
     |-- renderer.js
     |
-    |-- index.html    (Ficheros para la representación gráfica.)
+    |-- index.html                    (Ficheros para la representación gráfica.)
     |-- style.css
     `-- switches.svg
  ```
