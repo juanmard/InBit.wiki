@@ -218,7 +218,7 @@ Para ello se descomentará la línea 20 del ejemplo
   // Open the DevTools.
   mainWindow.webContents.openDevTools()
 ```
-Y se le dirá a la ventana de la aplicación que puede modificar su tamaño, cambiando en la línea 9 el _"realizable"_ por _"true"_.
+Y se le dirá a la ventana de la aplicación que puede modificar su tamaño, cambiando en la línea 9 el _"resizable"_ por _"true"_.
 
 ```javascript
   // Create the browser window.
