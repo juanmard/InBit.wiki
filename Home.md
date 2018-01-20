@@ -126,7 +126,7 @@ $ node_modules/electron/dist/electron .
 Como curiosidad, si no se incluye el punto final, _Electron_, al no especificar un directorio con la estructura que espera, nos responde con una aplicación de bienvenida.
 
 ## Probando _yarn_ como gestor de paquetes.
-[**_Yarn_**](https://yarnpkg.com/lang/en/https://yarnpkg.com/lang/en/) es un gestor de paquetes más rápido, más seguro y confiable manejando las dependencias.
+[**_Yarn_**](https://yarnpkg.com/lang/en/) es un gestor de paquetes más rápido, más seguro y confiable manejando las dependencias.
 
 Para instalarlo en _Debian_ únicamente hay que añadir la fuente:
 ```bash
